@@ -1,0 +1,6 @@
+source_file,document_id,pdf_title,page_count,pages_with_text,total_chars,status,error
+paper1.pdf,89255631f70b,,12,12,58564,OK,
+paper2.pdf,7aa40c41f9ae,,10,10,49716,OK,
+paper3.pdf,da27f8eaac44,Using a cohort study of diabetes and peripheral artery disease to compare logistic regression and machine learning via random forest modeling,10,10,46098,OK,
+paper4.pdf,880ec0847443,Predicting long-term type 2 diabetes with support vector machine using oral glucose tolerance test,11,11,39412,OK,
+paper5.pdf,512ed10ac5f6,Machine-learning to stratify diabetic patients using novel cardiac biomarkers and integrative genomics,16,16,83110,OK,

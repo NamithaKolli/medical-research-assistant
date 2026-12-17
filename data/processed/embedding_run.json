@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-12-16T14:13:46.732542+00:00",
+  "source_chunks_file": "data/processed/chunks.jsonl",
+  "embeddings_file": "data/processed/embeddings.npy",
+  "metadata_file": "data/processed/embedding_metadata.jsonl",
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "batch_size": 8,
+  "embedding_dimension": 384,
+  "embedding_count": 413,
+  "dtype": "float32",
+  "normalized_embeddings": true,
+  "model_max_seq_length": 256,
+  "min_input_tokens": 45,
+  "max_input_tokens": 220,
+  "average_input_tokens": 200.3,
+  "skipped_empty_chunks": 0,
+  "python_version": "3.11.9",
+  "numpy_version": "2.4.6",
+  "torch_version": "2.15.0+cpu",
+  "sentence_transformers_version": "6.3.0"
+}

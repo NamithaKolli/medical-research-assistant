@@ -1,3 +1,6 @@
+data/raw_pdfs/
+data/processed/
+data/index/
 
 # Python environment and cache
 .venv/
